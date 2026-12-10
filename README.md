@@ -12,8 +12,6 @@ I primarily work with Python, FastAPI, databases, and modern frontend technologi
 
 **Backend:** FastAPI, Node.js, Express.js, REST APIs, AsyncIO
 
-**Frontend:** Vue.js, React.js, Tailwind CSS
-
 **Databases:** MongoDB, SQL Server, PostgreSQL, Redis
 
 **AI & GenAI:** LLM Integrations, RAG, Embeddings, Vector Search, Text-to-SQL, Gemini, Claude
