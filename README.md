@@ -12,9 +12,9 @@ I primarily work with Python, FastAPI, databases, and modern frontend technologi
 
 ### 💻 Technical Skills
 
-**Languages:** Python, JavaScript, TypeScript, SQL
+**Languages:** Python, SQL
 
-**Backend:** FastAPI, Node.js, Express.js, REST APIs, AsyncIO
+**Backend:** FastAPI, REST APIs, AsyncIO
 
 **Databases:** MongoDB, SQL Server, PostgreSQL, Redis
 
