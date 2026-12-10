@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./profile-banner.png" width="100%" />
+  <img src="./profile.png" width="100%" />
 </p>
 
 # Hi, I'm Pavani Torlikonda 👋
