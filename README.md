@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./profile-banner.png" width="100%" />
+</p>
+
 # Hi, I'm Pavani Torlikonda 👋
 
 ### Software Development Engineer | Backend Engineering | Applied AI
